@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thejas-an-portfolio.elegantknack4.chatgpt.site/sitemap.xml
